@@ -1,3 +1,7 @@
+## Changes in version FIXME
+
+  * Give `MutablePrimArray` a role annotation to prevent improper coercions.
+
 ## Changes in version 0.9.1.0
 
   * Make fromListN functions good consumers for list fusion.
