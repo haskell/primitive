@@ -168,6 +168,8 @@ instance NFData (PrimArray a) where
 -- garbage collected when no longer referenced.
 data MutablePrimArray s a = MutablePrimArray (MutableByteArray# s)
 
+type role MutablePrimArray nominal nominal
+
 instance Eq (MutablePrimArray s a) where
   (==) = sameMutablePrimArray
 
